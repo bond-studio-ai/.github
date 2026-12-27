@@ -7,7 +7,8 @@
 
 ## Documentation
 
-- [`documentation-wiki`](https://github.com/bond-studio-ai/documentation-wiki): Contains documentation related to infrastructure, provisioning and user access to resources.
+- [Developer Onboarding and Local Development](https://bondstudio.getoutline.com/doc/developer-onboarding-and-local-development-3OAH3BrJDx) in Outline covers local setup.
+- [Infrastructure and service access](https://bondstudio.getoutline.com/doc/set-up-n1VcuyhFTO) in Outline covers cloud resources, credentials and hosted databases.
 - [`service-logging-standard`](https://github.com/bond-studio-ai/.github/blob/main/docs/observability/service-logging-standard.md): Logging contract for active Bond services, jobs, workflows, mobile apps, and runtime workloads.
 
 ## Experimental
