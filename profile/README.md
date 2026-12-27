@@ -7,7 +7,7 @@
 
 ## Documentation
 
-- [Developer Onboarding and Local Development](https://bondstudio.getoutline.com/doc/developer-onboarding-and-local-development-3OAH3BrJDx) in Outline covers local setup.
+- [Developer Onboarding and Local Development](https://bondstudio.getoutline.com/doc/developer-onboarding-and-local-development-3OAH3BrJDx) in Outline covers local setup and points members to the repository guide.
 - [Infrastructure and service access](https://bondstudio.getoutline.com/doc/set-up-n1VcuyhFTO) in Outline covers cloud resources, credentials and hosted databases.
 - [`service-logging-standard`](https://github.com/bond-studio-ai/.github/blob/main/docs/observability/service-logging-standard.md): Logging contract for active Bond services, jobs, workflows, mobile apps, and runtime workloads.
 
@@ -18,6 +18,7 @@
 
 ## Infrastructure
 
+- Google Cloud infrastructure is managed with Pulumi. The member guide lists the application infrastructure, organization landing zone and database repositories.
 - [`infrastructure-pulumi-aws`](https://github.com/bond-studio-ai/infrastructure-pulumi-aws): Infrastructure as code for AWS resources using Pulumi.
 - [`infrastructure-pulumi-aws-lowes`](https://github.com/bond-studio-ai/infrastructure-pulumi-aws-lowes): Infrastructure as code for AWS resources using Pulumi.
 
@@ -50,12 +51,12 @@
 
 ## Scheduled
 
-- [`scheduled-nightly-database-backup`](https://github.com/bond-studio-ai/scheduled-nightly-database-backup): Scheduled job for nightly database backups.
+- The scheduled workflows run nightly Cloud SQL backups.
 
 ## Service
 
 - [`service-catalog`](https://github.com/bond-studio-ai/service-catalog): Service for managing product catalog data.
-- [`service-room`](https://github.com/bond-studio-ai/service-room): Service for returning room data
+- The Layout service owns room layouts, scans and measurements.
 - [`service-api-gateway`](https://github.com/bond-studio-ai/service-api-gateway): API Gateway for routing requests to various services.
 - [`service-users`](https://github.com/bond-studio-ai/service-users): The users service manages info about people & organizations who use our software
 - [`service-access-control`](https://github.com/bond-studio-ai/service-access-control): Service for storing user premission data
