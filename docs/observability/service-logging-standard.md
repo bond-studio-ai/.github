@@ -1,6 +1,6 @@
 # Bond Service Logging Standard
 
-This standard applies to every active Bond service, job, workflow, Lambda, web server, mobile runtime, Modal workload, and Unity server process that emits operational logs.
+This standard applies to every active Bond service, job, workflow, web server, mobile runtime, Modal workload, and Unity server process that emits operational logs.
 
 The goal is not "more logs." The goal is logs that are predictable, searchable in Grafana Loki, correlated with Tempo traces, and useful during incidents without leaking data or creating noise.
 
