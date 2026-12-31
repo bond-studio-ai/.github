@@ -19,8 +19,6 @@
 ## Infrastructure
 
 - Google Cloud infrastructure is managed with Pulumi. The member guide lists the application infrastructure, organization landing zone and database repositories.
-- [`infrastructure-pulumi-aws`](https://github.com/bond-studio-ai/infrastructure-pulumi-aws): Infrastructure as code for AWS resources using Pulumi.
-- [`infrastructure-pulumi-aws-lowes`](https://github.com/bond-studio-ai/infrastructure-pulumi-aws-lowes): Infrastructure as code for AWS resources using Pulumi.
 
 ## Ios
 
@@ -28,10 +26,9 @@
 - [`ios-certificates`](https://github.com/bond-studio-ai/ios-certificates): Match appstore certificates storage
 - [`ios-capture-sans-lidar`](https://github.com/bond-studio-ai/ios-capture-sans-lidar): Capture app for iOS that does not use LiDAR sensor.
 
-## Lambda
+## Image processing
 
-- [`lambda-image-processing`](https://github.com/bond-studio-ai/lambda-image-processing): Lambda function for processing images.
-- [`lambda-gltf-compressor`](https://github.com/bond-studio-ai/lambda-gltf-compressor): Lambda function for compressing GLTF files.
+- [`lambda-image-processing`](https://github.com/bond-studio-ai/lambda-image-processing): The image service of the CDN, which runs on Google Cloud.
 
 ## Mobile
 
@@ -44,7 +41,6 @@
 - [`package-nodejs-materials-list-generator`](https://github.com/bond-studio-ai/package-nodejs-materials-list-generator): Node.js package for generating materials list from room designs.
 - [`package-nodejs-bond-ts-core`](https://github.com/bond-studio-ai/package-nodejs-bond-ts-core): Core TypeScript library for bond studio projects.
 - [`package-nodejs-access-control-middleware`](https://github.com/bond-studio-ai/package-nodejs-access-control-middleware): Node.js middleware for access control in web applications.
-- [`package-nodejs-pulumi-components`](https://github.com/bond-studio-ai/package-nodejs-pulumi-components): Reusable Pulumi components for Node.js infrastructure projects.
 - [`package-nodejs-shared-utils`](https://github.com/bond-studio-ai/package-nodejs-shared-utils): Node.js package containing shared utility functions.
 - [`package-nodejs-api-contract`](https://github.com/bond-studio-ai/package-nodejs-api-contract): Node.js package for API contract definitions.
 - [`package-nodejs-widget-sdk`](https://github.com/bond-studio-ai/package-nodejs-widget-sdk): Node.JS widget SDK for integrating web application via iframe.
